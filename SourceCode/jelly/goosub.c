@@ -31,7 +31,7 @@ median-blur radius=2 alpha-percentile=68
 
 
 
-Fun fact this was a joke filter just to show off GEGL's potential */
+Fun fact this was a joke filter just to show off GEGLꞌs potential */
 
 
 #include "config.h"
@@ -95,7 +95,7 @@ property_double (tile_saturation, _("Goo Spacing"), 0.55)
 property_seed (seed, _("Goo Random seed"), rand)
 
 
-property_double  (alpha_percentile, _("Median's Alpha Percentile"), 63)
+property_double  (alpha_percentile, _("Medianꞌs Alpha Percentile"), 63)
   value_range (51, 76)
   description (_("Neighborhood alpha percentile"))
 
@@ -121,7 +121,7 @@ static void attach (GeglOperation *operation)
                                   "operation", "lb:custom-bevel", "blendmode", 8,
                                   NULL);
 
-/* My Custom Bevel's 8th blend mode is Grain Merge. This is NOT present in the build of custom bevel tht was excepted in Gimp.
+/* My Custom Bevelꞌs 8th blend mode is Grain Merge. This is NOT present in the build of custom bevel tht was excepted in Gimp.
 In the future I wish it would be possible to just type in the blend mode name */
 
     GeglNode *in    = gegl_node_new_child (gegl,
@@ -203,7 +203,7 @@ gegl_op_class_init (GeglOpClass *klass)
     "title",       _("Jelly"),
     "categories",  "Aristic",
     "reference-hash", "godo6a24o1600g0fjf25sb2ac",
-    "description", _("GEGL puts Jelly/Goo spots on a subject/object. You are expected to use a duplicate layer above and Gimp's layer mask or eraser to remove undersirable goo regions. This works well with the hard light blend mode on union or normal at 60-80% opacity. This filter is expected to be extremely slow. "
+    "description", _("GEGL puts Jelly/Goo spots on a subject/object. You are expected to use a duplicate layer above and Gimpꞌs layer mask or eraser to remove undersirable goo regions. This works well with the hard light blend mode on union or normal at 60-80% opacity. This filter is expected to be extremely slow. "
                      ""),
     NULL);
 }
